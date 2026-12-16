@@ -18,3 +18,74 @@ print(type(name))
 print(type(unique_numbers))
 print(type(person))
 print(unique_numbers)
+#==================================================
+
+s1 = "Victor"
+s2 = ' I want to say \"hello\"'
+print(s1 + s2)
+s3 = "First str\nSecond str \nThird str"
+print(s3)
+
+first_name = "Sveta"
+last_name = "Svetlaya"
+full_name = first_name + " " + last_name
+print(full_name)
+
+long_str = " Mama "*10
+print(long_str)
+
+city = "New York"
+temperature = 27
+text = f"The temperature is {temperature} in {city}"
+print(text)
+
+word = "Privet"
+print(word[0])
+print(word[3])
+print(word[3:5])
+print(word[3:])
+print(word[:5])
+print(word[1:len(word)])
+print(word[-1])
+print(word[::-1])
+
+text1 = " I like walking "
+text2 = "i love walking "
+print(text1)
+print(text2)
+
+print(text1.lower())
+print(text2.upper())
+print(text1.title())
+print(text2.title())
+print(text2.capitalize())
+
+print(text1.strip())
+print(text1.lstrip())
+print(text1.rstrip())
+
+print(text1.strip().replace('walking', 'hiking'))
+
+parts = text2.split(' ')
+print(parts)
+print(" ,".join(parts))
+print(text2.find('walking'))
+print("abracadabra".count('a'))
+print("abracadabra".index('a'))
+print("232323".isdigit())
+print("232323b".isdigit())
+print("Hhnjgjggfg".isalpha())
+
+# 16.12.2026 ---> "Year: 2026, month: 12, day: 16"
+
+data = "16.12.2026"
+day, month, year = data.split(".")
+print(f"Year: {year}, month: {month}, day: {day}")
+
+data1 = "16.12.2026"
+data1 = data1.split(".")
+print(f"Year: {data1[2]}, month: {data1[1]}, day: {data1[0]}")
+
+data2 = "My name is {} and I'm {} years old.".format("Sveta", 13)
+print(data2)
+
